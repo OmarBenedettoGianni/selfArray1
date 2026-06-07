@@ -1,4 +1,4 @@
-const arrayOriginale = [3, 7, -2, 5, 8, 1, 2, 5, 6, -4, 12, 25];
+let Numbers = [3, 7, -2, 5, 8, 1, 2, 5, 6, -4, 12, 25];
 
 function ordinaArrayRapido(array) {
   const ordineDecrescente = [...array].sort((a, b) => b - a);
@@ -8,4 +8,4 @@ function ordinaArrayRapido(array) {
   console.log("Crescente:  ", ordineCrescente);
 }
 
-ordinaArrayRapido(arrayOriginale);
+ordinaArrayRapido(Numbers);
